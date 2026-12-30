@@ -52,10 +52,6 @@ h1 .g{color:var(--gold)}
 .term{background:var(--ink);color:#A7F3D0;border-radius:16px;padding:18px 20px;font-family:ui-monospace,Menlo,monospace;font-size:13.5px;overflow-x:auto;box-shadow:0 20px 40px rgba(15,23,42,.18)}
 .term .p{color:var(--gold2)}
 .term .c{color:#94A3B8}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:34px 0}
-.stat{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff}
-.stat b{font-size:32px;color:var(--ink);display:block;line-height:1;font-variant-numeric:tabular-nums}
-.stat span{font-size:13px;color:var(--mut)}
 
 section{padding:52px 0}
 section.soft{background:var(--soft)}
