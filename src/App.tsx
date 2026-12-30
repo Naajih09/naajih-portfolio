@@ -184,6 +184,7 @@ export default function App() {
               </div>
               <div className="nav-actions">
                 <MotionToggle on={motionOn} onChange={setMotionOn} />
+                <div className="glass-wrap">
                 <Suspense fallback={<a className="glass-cta-link" href="mailto:biznaajih@gmail.com">Hire / collaborate</a>}>
                 <LiquidGlass
                   overLight
@@ -198,6 +199,7 @@ export default function App() {
                   <a className="glass-cta-link" href="mailto:biznaajih@gmail.com">Hire / collaborate</a>
                 </LiquidGlass>
                 </Suspense>
+                </div>
               </div>
             </nav>
           </div>
